@@ -2,14 +2,6 @@ import { useState } from "react";
 import { episodeList } from "./data";
 
 function EpisodeDetail({ oneEpisode }) {
-  // function isEmptyObject(obj) {
-  //   return (
-  //     typeof obj === "object" &&
-  //     obj?.constructor === Object &&
-  //     Object.keys(obj).length === 0
-  //   );
-  // }
-
   if (
     typeof oneEpisode !== "object" ||
     oneEpisode === null ||
@@ -27,6 +19,7 @@ function EpisodeDetail({ oneEpisode }) {
       <h2>Episode {oneEpisode.id}</h2>
       <h3>{oneEpisode.title}</h3>
       <p>{oneEpisode.description}</p>
+      <button>Watch now</button>
     </section>
   );
 }
